@@ -1,9 +1,15 @@
 # PlushieBlaze
+
 本作は、ぬいぐるみ型の自作コントローラーを使って遊ぶアクションゲームです。プレイヤーは恐竜のぬいぐるみを手に持ち、傾けて飛ぶ方向を操作し、ぬいぐるみを「握る」ことで火を噴いてステージ内のモノを燃やします。 GDC（Game Developers Conference）の「Alt.Ctrl.GDC」部門への出展を目標に、15人のチームで1学期（約半年）をかけて制作しました。私はリードプログラマーとしてコードレビューを行いながら、初期段階のハードウェア設計と、すべてのサウンドの制作・実装を担当しました。
+
+<img width="1344" height="814" alt="Image" src="https://github.com/user-attachments/assets/7667838f-a348-45ed-850a-752863e74c53" />
+<img width="1342" height="758" alt="Image" src="https://github.com/user-attachments/assets/a35a688c-7064-48eb-b91f-c18df6365b98" />
 
 **紹介動画**： https://www.youtube.com/watch?v=a4IBtE-t4KQ 
 
 ### **【作品詳細】**
+
+<img width="1308" height="443" alt="Image" src="https://github.com/user-attachments/assets/4986d571-3b28-4cce-846e-1ac511b6fcf7" />
 
 **1. 自作コントローラーのプロトタイプ開発** 
 
@@ -18,6 +24,8 @@ GarageBandとReaperを使って、すべてのBGMとSE（効果音）を作り�
 「火を噴く」アクションに合わせて、ステージのモノが変化する仕組み（トウモロコシがポップコーンになるなど）を作りました。また、エフェクトの追加とタイミングの調整も行い、ぬいぐるみを「握って火を噴く」時の気持ちよさをアップさせました。
 
 ### **【苦労・工夫した点】**
+
+<img width="734" height="350" alt="Image" src="https://github.com/user-attachments/assets/cfd02a57-e0d5-4b38-809c-fb9e1197dfe7" />
 
 **チームメンバーへのGitサポートとコードの管理**
 
